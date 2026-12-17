@@ -1,68 +1,32 @@
-
 # QR Code Generator
 
-A simple QR Code Generator built with Python. It allows users to enter a URL and automatically generate a QR code image.
-
-## Features
-
-- Generate QR codes from URLs.
-- Accept user input through the terminal.
-- Save generated QR codes as PNG images.
-- Simple and lightweight implementation.
-
-## Technologies Used
-
-- Python 3
-- qrcode
-- Pillow
+A small command-line program that creates a QR code image from a URL using Python's `qrcode` library.
 
 ## Requirements
 
-Install the required libraries:
+- Python 3
+- `qrcode` with Pillow support
+
+Install the dependency:
 
 ```bash
 pip install "qrcode[pil]"
 ```
 
-## How to Run
+## Run
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/qr-code-generator.git
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd qr-code-generator
-   ```
-
-3. Run the application:
-
-   ```bash
-   python main.py
-   ```
-
-4. Enter the URL when prompted.
-
-5. The generated QR code will be saved as `pngqrcode.png`.
-
-## Project Structure
-
-```text
-qr-code-generator/
-│
-├── main.py
-├── .gitignore
-└── README.md
+```bash
+git clone https://github.com/aliahmadi002/QR-code-generator.git
+cd QR-code-generator
+python qr.py
 ```
 
-## License
+Enter a URL when prompted.
 
-This project is open-source and available for educational purposes.
+## Output
 
+The program saves the generated image as `pngqrcode.png`. The output location is currently set to a path inside the script, so update `file_path` in `qr.py` if that location does not exist on your computer.
 
-## author
+## Author
 
-- [aliahamdi](https://github.com/aliahmadi002)
+[aliahmadi002](https://github.com/aliahmadi002)
